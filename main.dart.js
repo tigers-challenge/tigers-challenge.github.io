@@ -94931,7 +94931,9 @@ a3.db.push(new A.wz(a5*1.15,B.eH.rQ(3)))}if(B.eH.nu()<a4*1.2){a5=a3.go
 a6=a3.r
 a3.dx.push(new A.vZ(a5*1.05,a6-a5*(0.1+B.eH.nu()*0.12)))}a5=a3.fr+=a4
 a6=a3.fx
-if(!a6&&a5>9){a3.fr=0
+if(!a6)a5=a5>(a3.cy?3.5:9)
+else a5=!1
+if(a5){a3.fr=0
 a5=a3.fx=!0
 a3.fy=a3.go*1.05}else a5=a6
 if(a5){a5=a3.fy-a3.as*a4
