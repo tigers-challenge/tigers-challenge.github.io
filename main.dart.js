@@ -94922,7 +94922,8 @@ s=Math.max(1.15,2.2-a0*0.02)
 if(a0>2.5&&a1>s){b.dy=0
 a0=b.go
 b.db.push(new A.wy(a0*1.15,B.eH.avT()))}if(B.eH.Lx()<a*1.2){a0=b.go
-b.dx.push(new A.vY(a0*1.05,a0*(0.35+B.eH.Lx()*0.35)))}a0=b.fr+=a
+a1=b.r
+b.dx.push(new A.vY(a0*1.05,a1-a0*(0.3+B.eH.Lx()*0.28)))}a0=b.fr+=a
 a1=b.fx
 if(!a1&&a0>12){b.fr=0
 a0=b.fx=!0
@@ -94963,7 +94964,7 @@ A.avF.prototype={
 $1(a){return a.a<-this.a.go*0.2||a.d},
 $S:613}
 A.avP.prototype={
-$2(a,b){var s,r,q,p,o,n=null,m=this.a,l=m.go=b.b,k=b.d,j=k*0.78
+$2(a,b){var s,r,q,p,o,n=null,m=this.a,l=m.go=b.b,k=b.d,j=k*0.7
 m.r=j
 s=m.w
 r=m.y
@@ -95062,7 +95063,7 @@ $.T()
 a=new A.hr(B.b3,B.b6,B.c_,B.cl,B.br)
 a.r=B.EA.gp()
 a5.cB(new A.x(0,l,p,l+m),a)
-continue}for(a0=-10+((c&1)===0?0:5),l=c*31,a=2+c*0.07;a0<r;a0+=11){a1=B.h.bw(B.h.bw(l+B.h.c6(a0),9)+9,9)
+continue}for(a0=-10+((c&1)===0?0:5),l=c*31,a=2.3+c*0.1;a0<r;a0+=8){a1=B.h.bw(B.h.bw(l+B.h.c6(a0),9)+9,9)
 if(a1===0)a2=e
 else a2=(a1&1)===0?g:f
 a5.dG(new A.h(a0,b),a,a2)}}a3=this.f*0.055
