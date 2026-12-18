@@ -94929,9 +94929,9 @@ if(a5>2.5&&a6>s){a3.dy=0
 a5=a3.go
 a3.db.push(new A.wz(a5*1.15,B.eH.rQ(3)))}if(B.eH.nu()<a4*1.2){a5=a3.go
 a6=a3.r
-a3.dx.push(new A.vZ(a5*1.05,a6-a5*(0.05+B.eH.nu()*0.15)))}a5=a3.fr+=a4
+a3.dx.push(new A.vZ(a5*1.05,a6-a5*(0.1+B.eH.nu()*0.12)))}a5=a3.fr+=a4
 a6=a3.fx
-if(!a6&&a5>12){a3.fr=0
+if(!a6&&a5>9){a3.fr=0
 a5=a3.fx=!0
 a3.fy=a3.go*1.05}else a5=a6
 if(a5){a5=a3.fy-a3.as*a4
@@ -95105,36 +95105,37 @@ m.c=2
 m.b=B.aD
 l=a0+a1*0.035
 a5.du(new A.f(0,l),new A.f(a2,l),m)
-k=a2*0.17
-j=a1*0.085
+k=a2*0.16
+j=a1*0.062
 i=a2*0.52
 h=A.ag()
 h.r=B.Fn.gn()
 h.c=2.4
 h.d=B.bw
 h.b=B.aD
-a4=l-j
-g=i+k
-a5.c3(new A.w(i,a4,g,a4+j),h)
-f=A.ag()
-f.r=B.F2.gn()
-f.c=1
-for(e=1;e<6;++e){n=i+k*e/6
-a5.du(new A.f(n,a4),new A.f(n,l),f)}for(e=1;e<3;++e){d=l-j*e/3
-a5.du(new A.f(i,d),new A.f(g,d),f)}a4=b.b
+a4=l+4
+g=a4-j
+f=i+k
+a5.c3(new A.w(i,g,f,g+j),h)
+e=A.ag()
+e.r=B.F2.gn()
+e.c=1
+for(d=1;d<6;++d){n=i+k*d/6
+a5.du(new A.f(n,g),new A.f(n,a4),e)}for(d=1;d<3;++d){c=a4-j*d/3
+a5.du(new A.f(i,c),new A.f(f,c),e)}a4=b.b
 g=a4-1
 $.T()
-c=A.ag()
-c.r=B.oa.gn()
-a5.c3(new A.w(0,g,a3,g+3),c)
-c=a4+2
-a4=c+(a-a4)
+f=A.ag()
+f.r=B.oa.gn()
+a5.c3(new A.w(0,g,a3,g+3),f)
+f=a4+2
+a4=f+(a-a4)
 g=A.ag()
-g.smq(B.JC.ra(new A.w(0,c,a3,a4)))
-a5.c3(new A.w(0,c,a3,a4),g)
+g.smq(B.JC.ra(new A.w(0,f,a3,a4)))
+a5.c3(new A.w(0,f,a3,a4),g)
 for(;o<a2;o+=s){a3=new A.fw(B.aQ,B.aX,B.bE,B.bO,B.b7)
 a3.r=B.Ew.gn()
-a5.c3(new A.w(o,c,o+r,a4),a3)}a-=5
+a5.c3(new A.w(o,f,o+r,a4),a3)}a-=5
 a5.du(new A.f(0,a),new A.f(a2,a),m)},
 ajD(a,b){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e=this,d=b.b
 if(d===1){$.T()
