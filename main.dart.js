@@ -95027,7 +95027,7 @@ $1(a){return a.a<-this.a.p1*0.2},
 $S:612}
 A.avO.prototype={
 $2(a,b){var s=null,r=this.a,q=r.p1=b.b,p=b.d,o=r.r=p*0.78,n=r.w,m=r.y,l=r.f,k=r.dx,j=r.fr,i=r.fy,h=r.k4,g=t.p
-i=A.b([A.aHn(0,A.i4(s,s,s,new A.Xw(o,n,l,r.ok,q,q,p,m,h,!r.cx,!1,r.p2,r.id,new A.e(q*0.22+k,o-q*0.028+j),i,s),B.G))],g)
+i=A.b([A.aHn(0,A.i4(s,s,s,new A.Xw(o,n,l,r.ok,q,q,p,m,h,!r.cx,r.go<0.2,r.p2,r.id,new A.e(q*0.22+k,o-q*0.028+j),i,s),B.G))],g)
 if(r.cx&&!r.CW){q=r.Hk("\u0627\u0644\u0646\u0642\u0627\u0637",""+r.gNu(),B.P)
 p=r.Hk("\u062a\u0633\u062f\u064a\u062f",""+r.ch,B.ER)
 o=r.Hk("\u0627\u0644\u0623\u0647\u062f\u0627\u0641",""+r.ay,B.dF)
@@ -95408,6 +95408,7 @@ d2.jU(c6,o)
 c6=c2.as
 if(c6.a!==0){if(d0)n="jump"
 else if(d1)n="slide"
+else if(c2.Q)n="kick"
 else n=c2.z?"idle":B.Mf[B.h.bz(B.e.eY(c7*10),4)]
 m=c6.h(0,n)
 if(m==null)m=c6.h(0,"idle")
@@ -95415,9 +95416,8 @@ if(m!=null){l=c4*0.5
 c4=m.c
 c6=m.d
 k=l*c4/c6
-j=!1
-if(!d0)if(!d1){s=!c2.z
-j=s}i=j?Math.sin(c7*20)*1.6:0
+j=!d0&&!d1&&!c2.z&&!c2.Q
+i=j?Math.sin(c7*20)*1.6:0
 c7=d2.c
 J.ap(c7.save())
 c7.translate(c5,c8+i)
