@@ -94866,7 +94866,7 @@ case 2:if(!(h<8)){s=4
 break}n=B.KO[h]
 q=6
 s=9
-return A.k($.Jd().l4("assets/sprites/$n.png"),$async$qx)
+return A.k($.Jd().l4("assets/sprites/"+A.j(n)+".png"),$async$qx)
 case 9:m=b
 s=10
 return A.k(A.mt(J.jG(J.aEA(m)),!0,null,null),$async$qx)
