@@ -4478,5 +4478,45 @@
   "tier": 1,
   "color": "7f4f55",
   "h": "e0569dc549"
+ },
+ {
+  "id": "Q1024482",
+  "ar": "النادي الرياضي الصفاقسي",
+  "en": "CS Sfaxien",
+  "country": "تونس",
+  "founded": "1912",
+  "tier": 1,
+  "color": "cccccc",
+  "h": "08f1e01ac6"
+ },
+ {
+  "id": "Q679638",
+  "ar": "شباب بلوزداد",
+  "en": "CR Belouizdad",
+  "country": "الجزائر",
+  "founded": "1962",
+  "tier": 1,
+  "color": "f9dcd4",
+  "h": "da2abb4b66"
+ },
+ {
+  "id": "Q73965",
+  "ar": "نادي الهلال",
+  "en": "Al Hilal SFC",
+  "country": "السعودية",
+  "founded": "1957",
+  "tier": 1,
+  "color": "8294f7",
+  "h": "9f0b49a29e"
+ },
+ {
+  "id": "Q862218",
+  "ar": "شبيبة القبائل",
+  "en": "JS Kabylie",
+  "country": "الجزائر",
+  "founded": "1946",
+  "tier": 1,
+  "color": "c7d54a",
+  "h": "37c180a55c"
  }
 ]
