@@ -29072,7 +29072,7 @@ _.y=!0
 _.z=!1
 _.at=_.as=_.Q=null
 _.ax=0.5
-_.ay=1.15
+_.ay=0.96
 _.ch=!1
 _.c=_.a=null},
 axq:function axq(a){this.a=a},
@@ -96760,7 +96760,7 @@ r=A.OD(6,A.bH(m,m,B.n,m,new A.bo(B.FZ,m,A.d5(B.Gz,1),r,m,m,B.H),74,m,m,52),m,m,1
 q=A.dd(0,n.ch?420:0,0)
 p=n.ax
 o=n.ay
-o=A.bH(B.O,A.fo(A.m5(B.cc,A.b([k,s,r,A.aCb(A.bH(m,B.ED,B.n,m,B.Da,26,m,m,26),B.oD,q,p*300-13,o*190-13)],i),B.n,B.cx,m),190,300),B.n,m,m,216,m,m,m)
+o=A.bH(B.O,A.fo(A.m5(B.cc,A.b([k,s,r,A.aCb(A.bH(m,B.ED,B.n,m,B.Da,26,m,m,26),B.oD,q,p*300-13,o*190-13)],i),B.n,B.cx,m),190,300),B.n,m,m,244,m,m,m)
 if(n.y)k=B.cg
 else if(l)k=n.VG()
 else{k=n.at
@@ -96811,7 +96811,7 @@ s=J.b3(q)
 r.z=s.gbT(q)
 r.y=!1
 r.ax=0.5
-r.ay=1.15
+r.ay=0.96
 if(s.ga2(q))r.at="\u0645\u0634 \u0642\u0627\u062f\u0631 \u0623\u062c\u064a\u0628 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u062f\u0644\u0648\u0642\u062a\u064a"},
 $S:0}
 A.axw.prototype={
@@ -96834,7 +96834,7 @@ A.axs.prototype={
 $0(){var s=this.a
 s.ch=s.z=!1
 s.ax=0.5
-s.ay=1.15},
+s.ay=0.96},
 $S:0}
 A.axt.prototype={
 $0(){var s=this.a;++s.f
