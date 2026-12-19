@@ -4,35 +4,31 @@
 
   <script>
   (function () {
-    var FIX = 'tc-swfix-3';
+    var FIX = 'tc-swfix-4';
+    if (!('serviceWorker' in navigator) && !window.caches) return;
+    var had = false;
+    try { had = sessionStorage.getItem(FIX) === '1'; } catch (e) {}
     function clearAll() {
       var tasks = [];
       try {
-        if ('serviceWorker' in navigator) {
-          tasks.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
-            return Promise.all(rs.map(function (r) { return r.unregister(); }));
-          }).catch(function () {}));
-        }
+        tasks.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+          if (rs && rs.length) { window.__hadSW = true; }
+          return Promise.all((rs || []).map(function (r) { return r.unregister(); }));
+        }).catch(function () {}));
       } catch (e) {}
       try {
-        if (window.caches && caches.keys) {
-          tasks.push(caches.keys().then(function (ks) {
-            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
-          }).catch(function () {}));
-        }
+        tasks.push(caches.keys().then(function (ks) {
+          return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+        }).catch(function () {}));
       } catch (e) {}
       return Promise.all(tasks);
     }
-    var seen = false;
-    try { seen = localStorage.getItem(FIX) === '1'; } catch (e) {}
-    if (!seen) {
-      clearAll().then(function () {
-        try { localStorage.setItem(FIX, '1'); } catch (e) {}
-        try { location.reload(); } catch (e) {}
-      });
-    } else {
-      clearAll();
-    }
+    clearAll().then(function () {
+      if (window.__hadSW && !had) {
+        try { sessionStorage.setItem(FIX, '1'); } catch (e) {}
+        location.reload();
+      }
+    });
   })();
   </script>
 
@@ -81,13 +77,13 @@
 </head>
 <body>
   <!--
-    You can customize the "flutter_bootstrap.js?v=1797684657" script.
+    You can customize the "flutter_bootstrap.js?v=1797691198" script.
     This is useful to provide a custom configuration to the Flutter loader
     or to give the user feedback during the initialization process.
 
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js?v=1797684657" async></script>
+  <script src="flutter_bootstrap.js?v=1797691198" async></script>
 </body>
 </html>
