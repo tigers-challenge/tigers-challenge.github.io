@@ -4471,9 +4471,9 @@
  },
  {
   "id": "ar-usm-alger",
-  "ar": "USM Alger",
+  "ar": "اتحاد الجزائر",
   "en": "USM Alger",
-  "country": "",
+  "country": "الجزائر",
   "founded": "",
   "tier": 1,
   "color": "4d4b34",
@@ -4481,9 +4481,9 @@
  },
  {
   "id": "ar-al-faisaly-fc",
-  "ar": "Al-Faisaly FC",
+  "ar": "الفيصلي السعودي",
   "en": "Al-Faisaly FC",
-  "country": "",
+  "country": "السعودية",
   "founded": "",
   "tier": 1,
   "color": "7f4f55",
