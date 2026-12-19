@@ -230,16 +230,6 @@
   "h": "7e18dbcf51"
  },
  {
-  "id": "ar-usm-alger",
-  "ar": "اتحاد الجزائر",
-  "en": "USM Alger",
-  "country": "الجزائر",
-  "founded": "1937",
-  "tier": 1,
-  "color": "4d4b34",
-  "h": "004265732a"
- },
- {
   "id": "ar-js-kabylie",
   "ar": "شبيبة القبائل",
   "en": "JS Kabylie",
@@ -368,16 +358,6 @@
   "tier": 1,
   "color": "00171c",
   "h": "6d537911e0"
- },
- {
-  "id": "ar-al-faisaly-fc",
-  "ar": "الفيصلي السعودي",
-  "en": "Al-Faisaly FC",
-  "country": "السعودية",
-  "founded": "1954",
-  "tier": 1,
-  "color": "79464c",
-  "h": "e0569dc549"
  },
  {
   "id": "ar-al-taawoun-fc",
@@ -1738,16 +1718,6 @@
   "tier": 3,
   "color": "8a7273",
   "h": "1b5089a153"
- },
- {
-  "id": "Q73965",
-  "ar": "نادي الهلال",
-  "en": "Al Hilal SFC",
-  "country": "السعودية",
-  "founded": "1957",
-  "tier": 1,
-  "color": "2c4cf3",
-  "h": "9f0b49a29e"
  },
  {
   "id": "Q80882",
@@ -3740,16 +3710,6 @@
   "h": "9c217328b7"
  },
  {
-  "id": "Q1024482",
-  "ar": "النادي الرياضي الصفاقسي",
-  "en": "CS Sfaxien",
-  "country": "تونس",
-  "founded": "1912",
-  "tier": 1,
-  "color": "777777",
-  "h": "08f1e01ac6"
- },
- {
   "id": "Q1026324",
   "ar": "نادي كييتي",
   "en": "S.S. Chieti Calcio",
@@ -4370,26 +4330,6 @@
   "h": "3ffff270c9"
  },
  {
-  "id": "ar-al-nassr",
-  "ar": "نادي النصر السعودي",
-  "en": "Al-Nassr",
-  "country": "السعودية",
-  "founded": "1955",
-  "tier": 1,
-  "color": "8b8a5b",
-  "h": "3764fed5a3"
- },
- {
-  "id": "ar-far-rabat",
-  "ar": "نادي الجيش الملكي",
-  "en": "FAR Rabat",
-  "country": "المغرب",
-  "founded": "1958",
-  "tier": 1,
-  "color": "bbbc9c",
-  "h": "c8233dc770"
- },
- {
   "id": "ar-al-ahed-fc",
   "ar": "نادي العهد",
   "en": "Al Ahed FC",
@@ -4528,5 +4468,25 @@
   "tier": 1,
   "color": "d9d9d9",
   "h": "c662121a96"
+ },
+ {
+  "id": "ar-usm-alger",
+  "ar": "USM Alger",
+  "en": "USM Alger",
+  "country": "",
+  "founded": "",
+  "tier": 1,
+  "color": "4d4b34",
+  "h": "004265732a"
+ },
+ {
+  "id": "ar-al-faisaly-fc",
+  "ar": "Al-Faisaly FC",
+  "en": "Al-Faisaly FC",
+  "country": "",
+  "founded": "",
+  "tier": 1,
+  "color": "7f4f55",
+  "h": "e0569dc549"
  }
 ]
