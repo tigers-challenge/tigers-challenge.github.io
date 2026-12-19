@@ -1,6 +1,41 @@
 <!DOCTYPE html>
 <html>
 <head>
+
+  <script>
+  (function () {
+    var FIX = 'tc-swfix-3';
+    function clearAll() {
+      var tasks = [];
+      try {
+        if ('serviceWorker' in navigator) {
+          tasks.push(navigator.serviceWorker.getRegistrations().then(function (rs) {
+            return Promise.all(rs.map(function (r) { return r.unregister(); }));
+          }).catch(function () {}));
+        }
+      } catch (e) {}
+      try {
+        if (window.caches && caches.keys) {
+          tasks.push(caches.keys().then(function (ks) {
+            return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+          }).catch(function () {}));
+        }
+      } catch (e) {}
+      return Promise.all(tasks);
+    }
+    var seen = false;
+    try { seen = localStorage.getItem(FIX) === '1'; } catch (e) {}
+    if (!seen) {
+      clearAll().then(function () {
+        try { localStorage.setItem(FIX, '1'); } catch (e) {}
+        try { location.reload(); } catch (e) {}
+      });
+    } else {
+      clearAll();
+    }
+  })();
+  </script>
+
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -46,13 +81,13 @@
 </head>
 <body>
   <!--
-    You can customize the "flutter_bootstrap.js" script.
+    You can customize the "flutter_bootstrap.js?v=1797677320" script.
     This is useful to provide a custom configuration to the Flutter loader
     or to give the user feedback during the initialization process.
 
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="flutter_bootstrap.js?v=1797677320" async></script>
 </body>
 </html>
