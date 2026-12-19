@@ -95679,7 +95679,7 @@ s.c=14.5*d
 a.bI(new A.e(q,p-r),new A.e(q+h*d+c*1.5*d,p+r),s)},
 ei(a){return!0}}
 A.avS.prototype={
-$2(a,b){var s,r=this.a,q=a.c,p=a.d,o=r*q/p,n=-o*0.42,m=-r+2
+$2(a,b){var s,r=this.a,q=a.c,p=a.d,o=r*q/p,n=-o*0.28,m=-r+2
 $.S()
 s=A.a5()
 s.z=B.hP
