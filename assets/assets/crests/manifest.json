@@ -761,7 +761,7 @@
  },
  {
   "id": "fd-fifa",
-  "ar": "الاتحاد الدولي لكرة القدم (فيفا)",
+  "ar": "الاتحاد الدولي لكرة القدم",
   "en": "FIFA",
   "country": "عالمي",
   "founded": "",
@@ -771,7 +771,7 @@
  },
  {
   "id": "fd-uefa",
-  "ar": "الاتحاد الأوروبي لكرة القدم (يويفا)",
+  "ar": "الاتحاد الأوروبي لكرة القدم",
   "en": "UEFA",
   "country": "أوروبا",
   "founded": "",
@@ -781,7 +781,7 @@
  },
  {
   "id": "fd-confederation-of-african-football",
-  "ar": "الاتحاد الأفريقي لكرة القدم (كاف)",
+  "ar": "الاتحاد الأفريقي لكرة القدم",
   "en": "Confederation of African Football",
   "country": "أفريقيا",
   "founded": "",
@@ -791,7 +791,7 @@
  },
  {
   "id": "fd-conmebol",
-  "ar": "اتحاد أمريكا الجنوبية لكرة القدم (كونميبول)",
+  "ar": "اتحاد أمريكا الجنوبية لكرة القدم",
   "en": "CONMEBOL",
   "country": "أمريكا الجنوبية",
   "founded": "",
@@ -801,7 +801,7 @@
  },
  {
   "id": "fd-concacaf",
-  "ar": "اتحاد أمريكا الشمالية والوسطى والكاريبي (كونكاكاف)",
+  "ar": "اتحاد أمريكا الشمالية والوسطى والكاريبي",
   "en": "CONCACAF",
   "country": "أمريكا الشمالية",
   "founded": "",
@@ -811,7 +811,7 @@
  },
  {
   "id": "fd-asian-football-confederation",
-  "ar": "الاتحاد الآسيوي لكرة القدم (إيه إف سي)",
+  "ar": "الاتحاد الآسيوي لكرة القدم",
   "en": "Asian Football Confederation",
   "country": "آسيا",
   "founded": "",
@@ -821,7 +821,7 @@
  },
  {
   "id": "fd-oceania-football-confederation",
-  "ar": "اتحاد أوقيانوسيا لكرة القدم (أو إف سي)",
+  "ar": "اتحاد أوقيانوسيا لكرة القدم",
   "en": "Oceania Football Confederation",
   "country": "أوقيانوسيا",
   "founded": "",
@@ -3741,7 +3741,7 @@
  },
  {
   "id": "Q1131189",
-  "ar": "نادي ليفربول (الأوروغواي)",
+  "ar": "نادي ليفربول",
   "en": "Liverpool F.C. (Montevideo)",
   "country": "الأوروغواي",
   "founded": "1915",
@@ -4490,16 +4490,6 @@
   "h": "08f1e01ac6"
  },
  {
-  "id": "Q679638",
-  "ar": "شباب بلوزداد",
-  "en": "CR Belouizdad",
-  "country": "الجزائر",
-  "founded": "1962",
-  "tier": 1,
-  "color": "f9dcd4",
-  "h": "da2abb4b66"
- },
- {
   "id": "Q73965",
   "ar": "نادي الهلال",
   "en": "Al Hilal SFC",
@@ -4510,13 +4500,523 @@
   "h": "9f0b49a29e"
  },
  {
-  "id": "Q862218",
-  "ar": "شبيبة القبائل",
-  "en": "JS Kabylie",
-  "country": "الجزائر",
-  "founded": "1946",
+  "id": "ar-abou-qir-fertilizers-sc",
+  "ar": "نادي أبو قير للأسمدة",
+  "en": "Abou Qir Fertilizers SC",
+  "country": "مصر",
+  "founded": "",
   "tier": 1,
-  "color": "c7d54a",
-  "h": "37c180a55c"
+  "color": "a5b6be",
+  "h": "ede005da71"
+ },
+ {
+  "id": "ar-al-ahly-sc",
+  "ar": "النادي الأهلي",
+  "en": "Al Ahly SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d19e9a",
+  "h": "e7b4edef6f"
+ },
+ {
+  "id": "ar-bilqas-sc",
+  "ar": "نادي بلقاس",
+  "en": "Bilqas SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "a7b3f0",
+  "h": "29a4aeb03d"
+ },
+ {
+  "id": "ar-el-dakhleya-sc",
+  "ar": "نادي الداخلية",
+  "en": "El Dakhleya SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "b7b3a8",
+  "h": "c28471b4aa"
+ },
+ {
+  "id": "ar-el-entag-el-harby-sc",
+  "ar": "نادي الإنتاج الحربي",
+  "en": "El Entag El Harby SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "dac6ac",
+  "h": "18421dfc22"
+ },
+ {
+  "id": "ar-grand-hotel-fc",
+  "ar": "نادي جراند أوتيل",
+  "en": "Grand Hotel FC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d7d6d6",
+  "h": "847a81466c"
+ },
+ {
+  "id": "ar-al-ittihad-alexandria-club",
+  "ar": "الاتحاد السكندري",
+  "en": "Al Ittihad Alexandria Club",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "7cad69",
+  "h": "f322e65ba0"
+ },
+ {
+  "id": "ar-ittihad-el-shorta-sc",
+  "ar": "نادي اتحاد الشرطة",
+  "en": "Ittihad El Shorta SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d7dde8",
+  "h": "8d646576e6"
+ },
+ {
+  "id": "ar-kahrabaa-ismailia-sc",
+  "ar": "نادي كهرباء الإسماعيلية",
+  "en": "Kahrabaa Ismailia SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "aeb79d",
+  "h": "68fc569779"
+ },
+ {
+  "id": "ar-el-koroum-sc",
+  "ar": "نادي الكروم",
+  "en": "El Koroum SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "dd8b90",
+  "h": "c0c1fa534a"
+ },
+ {
+  "id": "ar-misr-lel-makkasa-sc",
+  "ar": "نادي مصر المقاصة",
+  "en": "Misr Lel Makkasa SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "979fab",
+  "h": "330ee68bdf"
+ },
+ {
+  "id": "ar-al-nasr-sc-egypt",
+  "ar": "نادي النصر",
+  "en": "Al Nasr SC (Egypt)",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "bdc4c6",
+  "h": "ddb0875a79"
+ },
+ {
+  "id": "ar-olympic-club-egypt",
+  "ar": "النادي الأوليمبي المصري",
+  "en": "Olympic Club (Egypt)",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "cb8d7f",
+  "h": "5f7e0e485c"
+ },
+ {
+  "id": "ar-el-qanah-fc",
+  "ar": "نادي القناة",
+  "en": "El Qanah FC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "8d9ab4",
+  "h": "a2e417caef"
+ },
+ {
+  "id": "ar-el-raja-sc",
+  "ar": "نادي الرجاء",
+  "en": "El Raja SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "e9aea2",
+  "h": "52018e7f63"
+ },
+ {
+  "id": "ar-el-shams-sc",
+  "ar": "نادي الشمس",
+  "en": "El Shams SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "897964",
+  "h": "773512dd03"
+ },
+ {
+  "id": "ar-suez-cement-sc",
+  "ar": "نادي أسمنت السويس",
+  "en": "Suez Cement SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "e6b88b",
+  "h": "25d2159961"
+ },
+ {
+  "id": "ar-suez-sc",
+  "ar": "نادي منتخب السويس",
+  "en": "Suez SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "8d89c6",
+  "h": "8691baba4c"
+ },
+ {
+  "id": "ar-tala-ea-el-gaish-sc",
+  "ar": "طلائع الجيش",
+  "en": "Tala'ea El Gaish SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d3dcc6",
+  "h": "1a7cc5f81b"
+ },
+ {
+  "id": "ar-tanta-sc",
+  "ar": "نادي طنطا",
+  "en": "Tanta SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d5d4ab",
+  "h": "34e2cb5a30"
+ },
+ {
+  "id": "ar-we-sc",
+  "ar": "نادي وي",
+  "en": "We SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "8a69b1",
+  "h": "82acfd85c0"
+ },
+ {
+  "id": "ar-zamalek-sc",
+  "ar": "نادي الزمالك",
+  "en": "Zamalek SC",
+  "country": "مصر",
+  "founded": "",
+  "tier": 1,
+  "color": "d9b5b7",
+  "h": "6e9205b782"
+ },
+ {
+  "id": "ar-al-ansar-fc-saudi-arabia",
+  "ar": "نادي الأنصار",
+  "en": "Al-Ansar FC (Saudi Arabia)",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "b5bf9e",
+  "h": "988531f5e7"
+ },
+ {
+  "id": "ar-al-batin-fc",
+  "ar": "نادي الباطن",
+  "en": "Al Batin FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "b4c0d3",
+  "h": "a92aac710a"
+ },
+ {
+  "id": "ar-al-ettifaq-club",
+  "ar": "نادي الاتفاق",
+  "en": "Al-Ettifaq Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "bbc2bc",
+  "h": "9b1025a979"
+ },
+ {
+  "id": "ar-al-fayha-club",
+  "ar": "نادي الفيحاء",
+  "en": "Al-Fayha Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "c4b8ad",
+  "h": "f3e84b2b47"
+ },
+ {
+  "id": "ar-al-hazem-fc",
+  "ar": "نادي الحزم",
+  "en": "Al-Hazem FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "fdd97a",
+  "h": "c1e2d16305"
+ },
+ {
+  "id": "ar-al-jabalain-club",
+  "ar": "نادي الجبلين",
+  "en": "Al-Jabalain Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "d8ccca",
+  "h": "612fc4007a"
+ },
+ {
+  "id": "ar-al-jeel-club",
+  "ar": "نادي الجيل",
+  "en": "Al-Jeel Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "b9e6d8",
+  "h": "0832223eb2"
+ },
+ {
+  "id": "ar-al-kawkab-fc",
+  "ar": "نادي الكوكب",
+  "en": "Al-Kawkab FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "989ab5",
+  "h": "ff68f20efc"
+ },
+ {
+  "id": "ar-al-kholood-club",
+  "ar": "نادي الخلود",
+  "en": "Al-Kholood Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "695a52",
+  "h": "c9962c1478"
+ },
+ {
+  "id": "ar-al-nahda-club-saudi-arabia",
+  "ar": "نادي النهضة",
+  "en": "Al-Nahda Club (Saudi Arabia)",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "6a94ba",
+  "h": "0170e411b5"
+ },
+ {
+  "id": "ar-al-najma-sc-saudi-arabia",
+  "ar": "نادي النجمة",
+  "en": "Al-Najma SC (Saudi Arabia)",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "bad0c2",
+  "h": "5e4af8a344"
+ },
+ {
+  "id": "ar-najran-s-fc",
+  "ar": "نادي نجران",
+  "en": "Najran S.FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "e5dab9",
+  "h": "36ded5db7f"
+ },
+ {
+  "id": "ar-al-nojoom-fc",
+  "ar": "نادي النجوم",
+  "en": "Al-Nojoom FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "e6d5a9",
+  "h": "ef0c0081aa"
+ },
+ {
+  "id": "ar-al-okhdood-club",
+  "ar": "نادي الأخدود",
+  "en": "Al-Okhdood Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "a6d4ec",
+  "h": "db81b9f81f"
+ },
+ {
+  "id": "ar-al-qadsiah-fc",
+  "ar": "نادي القادسية",
+  "en": "Al Qadsiah FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "fbc6c6",
+  "h": "f9ee124aed"
+ },
+ {
+  "id": "ar-al-raed-s-fc",
+  "ar": "نادي الرائد",
+  "en": "Al Raed S.FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "b87d7b",
+  "h": "56bbc4500f"
+ },
+ {
+  "id": "ar-al-rawdah-club",
+  "ar": "نادي الروضة",
+  "en": "Al-Rawdah Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "8a9e75",
+  "h": "0c9e82e2fd"
+ },
+ {
+  "id": "ar-al-riyadh-sc",
+  "ar": "نادي الرياض",
+  "en": "Al-Riyadh SC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "a17472",
+  "h": "4f9735da9e"
+ },
+ {
+  "id": "ar-al-shabab-club",
+  "ar": "نادي الشباب",
+  "en": "Al Shabab Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "dad2d0",
+  "h": "51cd24519c"
+ },
+ {
+  "id": "ar-al-shoulla-fc",
+  "ar": "نادي الشعلة",
+  "en": "Al-Shoulla FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "6d839c",
+  "h": "01c4d31993"
+ },
+ {
+  "id": "ar-al-tai-fc",
+  "ar": "نادي الطائي",
+  "en": "Al-Tai FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "d6d8d9",
+  "h": "3fcc2e35a4"
+ },
+ {
+  "id": "ar-al-watani-club",
+  "ar": "نادي الوطني",
+  "en": "Al-Watani Club",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "e8d6d8",
+  "h": "057a79cac5"
+ },
+ {
+  "id": "ar-al-wehda-fc",
+  "ar": "نادي الوحدة",
+  "en": "Al Wehda FC",
+  "country": "السعودية",
+  "founded": "",
+  "tier": 1,
+  "color": "b8a098",
+  "h": "f1b86b9832"
+ },
+ {
+  "id": "ar-cay-berrechid",
+  "ar": "نادي يوسفية برشيد",
+  "en": "CAY Berrechid",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "829788",
+  "h": "090000419d"
+ },
+ {
+  "id": "ar-chabab-houara",
+  "ar": "نادي شباب هوارة",
+  "en": "Chabab Houara",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "eec2a6",
+  "h": "e548b03997"
+ },
+ {
+  "id": "ar-scc-mohamm-dia",
+  "ar": "نادي شباب المحمدية",
+  "en": "SCC Mohammédia",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "b06e70",
+  "h": "c7eac0a551"
+ },
+ {
+  "id": "ar-difa-hassani-el-jadidi",
+  "ar": "الدفاع الحسني الجديدي",
+  "en": "Difaâ Hassani El Jadidi",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "cbe1c9",
+  "h": "80ffb8e678"
+ },
+ {
+  "id": "ar-ir-tanger",
+  "ar": "نادي اتحاد طنجة",
+  "en": "IR Tanger",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "e2e6f5",
+  "h": "97222e054f"
+ },
+ {
+  "id": "ar-kac-marrakech",
+  "ar": "نادي الكوكب المراكشي",
+  "en": "KAC Marrakech",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "e4d4d1",
+  "h": "45cd3e30e4"
+ },
+ {
+  "id": "ar-cod-mekn-s",
+  "ar": "النادي المكناسي",
+  "en": "COD Meknès",
+  "country": "المغرب",
+  "founded": "",
+  "tier": 1,
+  "color": "ec908d",
+  "h": "41a1e564cc"
  }
 ]
