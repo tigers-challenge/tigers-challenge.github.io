@@ -99153,7 +99153,7 @@ case 1:return A.p(q,r)}})
 return A.q($async$AB,r)},
 We(){var s,r,q=this,p=null,o=J.h0(q.e)?5:J.by(q.e),n=q.r
 if(n===o)s="\u062e\u0645\u0633\u0629 \u0645\u0646 \u062e\u0645\u0633\u0629! \ud83c\udfaf"
-else s=n>=3?"\u062a\u0633\u062f\u064a\u062f \u062d\u0644\u0648 \ud83d\udc4f":"\u0643\u0645\u0651\u0644 \u062a\u0645\u0631\u064a\u0646"
+else s=n>=3?"\u062a\u0633\u062f\u064a\u062f \u062d\u0644\u0648 \ud83d\udc4f":"\u062e\u0644\u0635\u062a \u0627\u0644\u062a\u0645\u0631\u064a\u0646"
 n=A.b([A.ac(s,p,p,p,p,B.WV,B.aF,p),B.bG,A.ac(A.cR(""+n+" \u0623\u0647\u062f\u0627\u0641 \u0645\u0646 "+o),p,p,p,p,B.Zr,p,p),B.bS,A.ac(A.cR(""+q.w+" \u062a\u0633\u062f\u064a\u062f\u0629 \u0628\u0631\u0647"),p,p,p,p,B.bJ,p,p),B.b4],t.p)
 if(q.ay)n.push(A.bv(p,B.a1A,B.n,p,p,new A.bh(B.B.dH(0.16),p,p,A.bz(20),p,p,B.C),p,p,p,B.fj,B.IU,p,p,p))
 r=q.ax
